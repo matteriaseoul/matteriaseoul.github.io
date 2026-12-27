@@ -12,18 +12,18 @@
   /* ---------------- UI STRINGS (the serious frame) ---------------- */
   var UI = {
     ko: {
-      docTitle: '맛테리아 · MATTERIA SEOUL — Design B / High-End Monochrome (프로토타입)',
-      protoTag: '디자인 프로토타입 · 샘플 콘텐츠만 포함',
+      docTitle: '맛테리아 · MATTERIA SEOUL',
+      protoTag: 'SEOUL · FIELD NOTES',
       uAbout: '소개', uNewsletter: '뉴스레터', uInstagram: '인스타그램 ↗',
       tagline: '맛과 인테리어를 기록한다. 가끔 허리가 좀 아픈 의자도.',
       minRead: '분 읽기',
-      heroCta: '전문 읽기',
-      indexKo: '최근 기록',
-      indexCount: function (n) { return n + '편 · 모두 가상 샘플'; },
-      empty: '이 섹션에는 아직 글이 없습니다. (샘플은 총 6편뿐)',
-      bandKicker: 'VMD NOTE — METHOD',
-      bandTitle: '모든 공간은<br>네 겹으로 읽는다.',
-      bandSide: 'THE FRAME IS SERIOUS · THE NOTES ARE NOT · 01—04',
+      heroCta: '읽기',
+      indexKo: '기록',
+      indexCount: function (n) { return n + '편'; },
+      empty: '아직 글이 올라오지 않았어요.',
+      bandKicker: 'METHOD',
+      bandTitle: '공간을 볼 때<br>챙겨 보는 네 가지.',
+      bandSide: '01—04',
       layers: [
         { en: 'ZONING', ko: '조닝', d: '눈이 처음 닿는 곳. 보통 거기 뭔가 팔려고 놓았다.' },
         { en: 'FLOW', ko: '동선', d: '몸이 끌려가는 길. 내가 고른 길이 아니라.' },
@@ -31,58 +31,56 @@
         { en: 'DETAIL', ko: '디테일', d: '소품, 선반, 사인, 가격. 마지막 10%처럼 보이는 진짜 50%.' }
       ],
       aboutKicker: 'ABOUT — 맛테리아',
-      aboutStatement: '서울의 방을 VMD의 눈으로 읽는다. 예쁜 건 예쁘다고, 불편한 건 불편하다고.',
-      aboutP1: '맛테리아는 서울의 레스토랑·카페·매장을 조닝, 동선, 빛, 소재, 디테일의 순서로 읽는 에디토리얼이다. 칭찬은 아끼지 않되, 불편한 의자는 불편하다고 쓴다. 대체로 정중한 말투로.',
-      aboutP2: '이 페이지의 모든 장소·가격·영업시간·후기는 레이아웃과 톤을 검증하려고 쓴 가상 샘플이다. 실제로 여기 적힌 식당에 가서 팔운동을 한 사람은 아직 없다.',
+      aboutStatement: '맛있던 것과 좋았던 공간, 그리고 가끔 불편했던 의자를 기록한다.',
+      aboutP1: '맛테리아는 먹고 마시고 머문 곳을 조닝, 동선, 빛, 소재, 디테일로 가볍게 적어 두는 개인 아카이브다. 좋았던 건 좋았다고, 아쉬웠던 건 아쉬웠다고 쓴다.',
+      aboutP2: '',
       facts: [
-        { t: 'EDITOR', d: '이승택 — 서울. 패션·리테일 공간과 인테리어 디자인.' },
-        { t: 'LANGUAGES', d: '한국어 · English (KO / EN)' },
-        { t: 'STATUS', d: '프로토타입 v1.0 · 2026-12-27 · 디자인 샘플' },
-        { t: 'NOTES', d: '가칭 — 도메인·계정·상표 미확정' }
+        { t: 'EDITOR', d: '이승택 — 서울.' },
+        { t: 'LANGUAGES', d: '한국어 · English' }
       ],
-      nlKicker: 'NEWSLETTER — VISUAL DEMO ONLY',
-      nlTitle: '주 1회, 편지 한 통. 불편한 의자 소식도 함께.',
-      nlDek: '실제 사이트에서는 이메일 도구와 연결됩니다. 이 프로토타입에서는 이 브라우저에만 저장되며 어디로도 전송되지 않습니다.',
+      nlKicker: 'NEWSLETTER',
+      nlTitle: '새 글 소식 받아보기.',
+      nlDek: '이메일 구독 기능은 준비 중이에요.',
       nlBtn: '구독하기',
-      nlNote: 'DEMO · 저장은 이 기기에만 됩니다. 실제 발송 없음.',
-      nlOk: '이 기기에 저장했습니다 (시연용). 어디로도 전송되지 않았습니다.',
-      nlSaved: '이 기기에 이미 저장됨 (시연용): ',
-      nlErr: '시연용 폼을 테스트하려면 올바른 이메일 주소를 입력하세요.',
+      nlNote: '준비 중입니다. 입력한 주소는 이 기기에만 임시 저장돼요.',
+      nlOk: '이 기기에 임시 저장했어요.',
+      nlSaved: '이미 저장된 주소: ',
+      nlErr: '올바른 이메일 주소를 입력해 주세요.',
       footIndex: 'INDEX', footElse: 'ELSEWHERE', footContact: 'CONTACT',
       footInstagram: '인스타그램 ↗', footNewsletter: '뉴스레터',
-      footContactNote: '플레이스홀더 — 실제 연락처 아님',
-      footPlaceholder: 'PLACEHOLDER',
-      footNote: '디자인 확인용 가상 샘플 — 이 사이트의 모든 장소·가격·영업시간·후기는 레이아웃과 톤을 검증하려고 쓴 창작 내용이며 실제 매장 리뷰가 아닙니다. 사진 또한 레이아웃 미리보기용 이미지입니다.',
-      footLegal: '© 2026 맛테리아 MATTERIA SEOUL — 가칭 · 디자인 프로토타입. 도메인·계정·상표 미확정.',
+      footContactNote: '준비 중',
+      footPlaceholder: '',
+      footNote: '',
+      footLegal: '© 2026 맛테리아 MATTERIA SEOUL',
       back: '← INDEX',
-      readerSample: 'DESIGN SAMPLE — 가상 장소',
-      byline: 'BY 이승택 · SEUNGTAEK LEE',
-      checkTitle: 'VMD CHECK',
-      checkSub: '3줄 평 · 고정 포맷',
-      checkFoot: '■ 마음에 든 점 · □ 아쉬운 점',
-      vmdNoteTitle: 'VMD NOTE', vmdNoteSub: '공간 해부 · 샘플',
+      readerSample: '',
+      byline: '이승택',
+      checkTitle: 'MEMO',
+      checkSub: '3줄 평',
+      checkFoot: '■ 좋았음 · □ 아쉬움',
+      vmdNoteTitle: 'SPACE NOTE', vmdNoteSub: '',
       vmdKeys: [['zoning', '01 ZONING'], ['flow', '02 FLOW'], ['light', '03 LIGHT & MATERIAL'], ['detail', '04 DETAIL']],
-      infoTitle: 'PRACTICAL INFO', infoSub: '모든 값은 샘플',
-      infoRows: [['district', '지역'], ['station', '가까운 역'], ['hours', '영업시간'], ['closed', '휴무'], ['price', '가격대'], ['seats', '좌석'], ['booking', '예약'], ['english', '영어 메뉴']],
-      galTitle: 'GALLERY', galSub: '샘플 사진 · 가상 장소',
-      nextLabel: 'NEXT ENTRY — 다음 기록',
-      artDisclaimer: '이 글은 디자인 확인용 가상 샘플입니다. 장소·가격·영업시간·후기는 모두 창작이며 실제 업체와 무관합니다.',
-      figCap: '레이아웃 확인용 샘플 이미지.',
+      infoTitle: 'INFO', infoSub: '',
+      infoRows: [['district', '지역'], ['station', '이동'], ['hours', '날짜'], ['closed', '휴무'], ['price', '가격'], ['seats', '방문'], ['booking', '예약'], ['english', '영어']],
+      galTitle: 'PHOTOS', galSub: '',
+      nextLabel: 'NEXT',
+      artDisclaimer: '',
+      figCap: '',
       readArrow: '읽기 →'
     },
     en: {
-      docTitle: 'MATTERIA SEOUL — Design B / High-End Monochrome (Prototype)',
-      protoTag: 'DESIGN PROTOTYPE · SAMPLE CONTENT ONLY',
+      docTitle: 'MATTERIA SEOUL',
+      protoTag: 'SEOUL · FIELD NOTES',
       uAbout: 'ABOUT', uNewsletter: 'NEWSLETTER', uInstagram: 'INSTAGRAM ↗',
       tagline: 'Taste & Interior. Occasionally questionable chairs.',
       minRead: 'MIN READ',
-      heroCta: 'READ THE NOTE',
-      indexKo: 'RECENT ENTRIES',
-      indexCount: function (n) { return n + (n === 1 ? ' ENTRY' : ' ENTRIES') + ' · ALL SAMPLE'; },
-      empty: 'Nothing in this section yet. (There are only six samples.)',
-      bandKicker: 'VMD NOTE — METHOD',
-      bandTitle: 'Every room gets read in four layers.',
-      bandSide: 'THE FRAME IS SERIOUS · THE NOTES ARE NOT · 01—04',
+      heroCta: 'READ',
+      indexKo: 'ENTRIES',
+      indexCount: function (n) { return n + (n === 1 ? ' ENTRY' : ' ENTRIES'); },
+      empty: 'No entries here yet.',
+      bandKicker: 'METHOD',
+      bandTitle: 'Four things I notice<br>in a room.',
+      bandSide: '01—04',
       layers: [
         { en: 'ZONING', ko: '', d: 'Where the eye lands first. Usually because someone put something there to sell you.' },
         { en: 'FLOW', ko: '', d: 'The path your body is pulled along. Not the one you would have chosen.' },
@@ -90,43 +88,41 @@
         { en: 'DETAIL', ko: '', d: 'The prop, the shelf, the sign, the price. The last 10% that is actually 50%.' }
       ],
       aboutKicker: 'ABOUT — MATTERIA',
-      aboutStatement: 'We read Seoul’s rooms the way a visual merchandiser does. Beautiful is beautiful. Uncomfortable is also mentioned.',
-      aboutP1: 'MATTERIA reads Seoul’s restaurants, cafés and shops in the order a VMD does: zoning, flow, light and material, detail. Praise where it is due, and an honest word about the chair. Usually in a polite tone of voice.',
-      aboutP2: 'Every venue, price, hour and verdict on this page is sample copy written to test layout and tone. Nobody has actually been to these restaurants and come home with tired arms.',
+      aboutStatement: 'Good food, good rooms, and the occasional questionable chair.',
+      aboutP1: 'MATTERIA is a personal notebook on places worth eating in and looking at — zoning, flow, light, material, and whatever stood out.',
+      aboutP2: '',
       facts: [
-        { t: 'EDITOR', d: 'Seungtaek Lee — Seoul. Fashion, retail space and interior design.' },
-        { t: 'LANGUAGES', d: 'Korean · English (KO / EN toggle)' },
-        { t: 'STATUS', d: 'Prototype v1.0 · 2026-12-27 · Design sample' },
-        { t: 'NOTES', d: 'Working title — no domain, account or trademark claimed' }
+        { t: 'EDITOR', d: 'Seungtaek Lee — Seoul.' },
+        { t: 'LANGUAGES', d: 'Korean · English' }
       ],
-      nlKicker: 'NEWSLETTER — VISUAL DEMO ONLY',
-      nlTitle: 'One letter a week, including notes on uncomfortable chairs.',
-      nlDek: 'In the live site this form connects to an email tool. In this prototype the address is stored in this browser only and is sent nowhere.',
+      nlKicker: 'NEWSLETTER',
+      nlTitle: 'Occasional notes when something new goes up.',
+      nlDek: 'Email delivery is coming soon.',
       nlBtn: 'SUBSCRIBE',
-      nlNote: 'DEMO · stored on this device only. Nothing is sent.',
-      nlOk: 'Saved on this device (demo only). Nothing was sent.',
-      nlSaved: 'Already saved on this device (demo): ',
-      nlErr: 'Enter a valid email address to test the form.',
+      nlNote: 'Coming soon. Stored locally on this device for now.',
+      nlOk: 'Saved locally on this device.',
+      nlSaved: 'Already saved locally: ',
+      nlErr: 'Please enter a valid email address.',
       footIndex: 'INDEX', footElse: 'ELSEWHERE', footContact: 'CONTACT',
       footInstagram: 'INSTAGRAM ↗', footNewsletter: 'NEWSLETTER',
-      footContactNote: 'Placeholder — not a real contact',
-      footPlaceholder: 'PLACEHOLDER',
-      footNote: 'Design sample only — every venue, price, hour and verdict on this site is fictional copy written to test layout and tone. Photographs are sample images for layout preview.',
-      footLegal: '© 2026 MATTERIA SEOUL — working title · design prototype. No domain, account or trademark claimed.',
+      footContactNote: 'Coming soon',
+      footPlaceholder: '',
+      footNote: '',
+      footLegal: '© 2026 MATTERIA SEOUL',
       back: '← INDEX',
-      readerSample: 'DESIGN SAMPLE — FICTIONAL VENUE',
-      byline: 'BY SEUNGTAEK LEE · 이승택',
-      checkTitle: 'VMD CHECK',
-      checkSub: 'THE THREE-LINE VERDICT',
-      checkFoot: '■ endorsed · □ caveat',
-      vmdNoteTitle: 'VMD NOTE', vmdNoteSub: 'SPATIAL READ · SAMPLE',
+      readerSample: '',
+      byline: 'SEUNGTAEK LEE',
+      checkTitle: 'MEMO',
+      checkSub: '3 LINES',
+      checkFoot: '■ yes · □ caveat',
+      vmdNoteTitle: 'SPACE NOTE', vmdNoteSub: '',
       vmdKeys: [['zoning', '01 ZONING'], ['flow', '02 FLOW'], ['light', '03 LIGHT & MATERIAL'], ['detail', '04 DETAIL']],
-      infoTitle: 'PRACTICAL INFO', infoSub: 'ALL VALUES ARE SAMPLE',
-      infoRows: [['district', 'DISTRICT'], ['station', 'NEAREST STATION'], ['hours', 'HOURS'], ['closed', 'CLOSED'], ['price', 'PRICE BAND'], ['seats', 'SEATS'], ['booking', 'BOOKING'], ['english', 'ENGLISH MENU']],
-      galTitle: 'GALLERY', galSub: 'SAMPLE PHOTOGRAPHS · FICTIONAL VENUE',
-      nextLabel: 'NEXT ENTRY',
-      artDisclaimer: 'Design sample only. The venue, prices and hours are fictional and unrelated to any real business.',
-      figCap: 'Sample image for layout review.',
+      infoTitle: 'INFO', infoSub: '',
+      infoRows: [['district', 'LOCATION'], ['station', 'GETTING THERE'], ['hours', 'DATE'], ['closed', 'CLOSED'], ['price', 'PRICE'], ['seats', 'VISIT'], ['booking', 'BOOKING'], ['english', 'ENGLISH']],
+      galTitle: 'PHOTOS', galSub: '',
+      nextLabel: 'NEXT',
+      artDisclaimer: '',
+      figCap: '',
       readArrow: 'Read →'
     }
   };
@@ -268,7 +264,6 @@
     '<section class="hero" aria-label="Featured entry">' +
       '<figure class="hero-media">' +
         '<a class="media-link" href="#/p/' + hero.id + '" aria-label="' + hero.title[l] + '"><img src="' + hero.cover + '" alt=""></a>' +
-        '<figcaption><span>FIG. 01</span> ' + u.figCap + '</figcaption>' +
       '</figure>' +
       '<div class="hero-copy">' +
         '<div class="kicker">ISSUE ' + DATA.issue + ' — ' + secOf(hero).toUpperCase() + ' · ' + hero.type + ' · ' + hero.district[l] + '</div>' +
@@ -339,8 +334,9 @@
 
     var body = p.body[l];
     var secs = body.map(function (s, i) {
+      var heading = s.h ? '<h2><span class="b-n">' + pad(i + 1) + '</span>' + s.h + '</h2>' : '';
       return '<section class="b-sec">' +
-        '<h2><span class="b-n">' + pad(i + 1) + '</span>' + s.h + '</h2>' +
+        heading +
         s.p.map(function (para) { return '<p>' + para + '</p>'; }).join('') +
       '</section>';
     });
@@ -360,8 +356,8 @@
       return '<div><dt>' + kv[1] + '</dt><dd>' + p.info[l][kv[0]] + '</dd></div>';
     }).join('');
 
-    var gal = p.gallery.map(function (g, i) {
-      return '<figure><img src="' + g.src + '" alt=""><figcaption><span>FIG. ' + pad(i + 2) + '</span> ' + g.cap[l] + '</figcaption></figure>';
+    var gal = p.gallery.map(function (g) {
+      return '<figure><img src="' + g.src + '" alt=""><figcaption>' + g.cap[l] + '</figcaption></figure>';
     }).join('');
 
     return '<article class="reader" id="reader">' +
@@ -389,7 +385,6 @@
 
       '<figure class="art-lead">' +
         '<img src="' + p.cover + '" alt="">' +
-        '<figcaption><span>FIG. 01</span> ' + u.figCap + '</figcaption>' +
       '</figure>' +
 
       '<div class="art-cols">' +
@@ -411,17 +406,17 @@
         '<div class="gal-grid">' + gal + '</div>' +
       '</section>' +
 
-      '<section class="art-next">' +
-        '<div class="kicker">' + u.nextLabel + '</div>' +
-        '<a class="next-card" href="#/p/' + next.id + '">' +
-          '<div class="next-media"><img src="' + next.cover + '" alt=""></div>' +
-          '<div class="next-copy"><span class="next-top">N° ' + next.n + ' — ' + secOf(next).toUpperCase() + ' · ' + next.type + ' · ' + next.district[l] + '</span>' +
-          '<h3>' + next.title[l] + '</h3><p>' + next.dek[l] + '</p></div>' +
-          '<span class="next-arrow" aria-hidden="true">→</span>' +
-        '</a>' +
-      '</section>' +
-
-      '<p class="art-disclaimer">' + u.artDisclaimer + '</p>' +
+      (POSTS.length > 1
+        ? '<section class="art-next">' +
+            '<div class="kicker">' + u.nextLabel + '</div>' +
+            '<a class="next-card" href="#/p/' + next.id + '">' +
+              '<div class="next-media"><img src="' + next.cover + '" alt=""></div>' +
+              '<div class="next-copy"><span class="next-top">N° ' + next.n + ' — ' + secOf(next).toUpperCase() + ' · ' + next.type + ' · ' + next.district[l] + '</span>' +
+              '<h3>' + next.title[l] + '</h3><p>' + next.dek[l] + '</p></div>' +
+              '<span class="next-arrow" aria-hidden="true">→</span>' +
+            '</a>' +
+          '</section>'
+        : '') +
     '</article>';
   }
 
